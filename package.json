@@ -1,0 +1,16 @@
+{
+  "name": "ai-chat-app",
+  "version": "1.0.0",
+  "description": "Modern AI chatbot app with Claude API integration",
+  "private": true,
+  "scripts": {
+    "install:all": "cd mobile && npm install && cd ../server && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:mobile": "cd mobile && npm start",
+    "build:server": "cd server && npm run build",
+    "start:server": "cd server && npm start"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
